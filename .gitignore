@@ -20,6 +20,10 @@ dist/
 .env
 .DS_Store
 
+# Generated telemetry artifacts (keep Markdown summaries)
+output/*.parquet
+output/*.csv
+
 # IDE & Agent configs
 .vscode/
 .idea/
